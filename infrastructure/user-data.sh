@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euxo pipefail
  
-PROJECT_REPOSITORY="https://github.com/uashraf01/aws-ec2-web-server.git"
+PROJECT_REPOSITORY="https://github.com/uashraf01/aws-ec2-web-server-.git"
 TEMPORARY_DIRECTORY="/tmp/aws-ec2-web-server"
 WEB_DIRECTORY="/var/www/html"
  
